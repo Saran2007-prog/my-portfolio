@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saranstalin Sarveswaran | Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #0d6efd; /* Bootstrap Primary Blue */
+            --secondary-color: #6c757d;
+            --bg-light: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .hero-section h1 {
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero-section p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 1.5rem;
+            margin: 0 10px;
+            transition: opacity 0.3s;
+        }
+
+        .social-icons a:hover {
+            opacity: 0.7;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50%;
+            height: 3px;
+            background: var(--secondary-color);
+            margin-top: 5px;
+        }
+
+        /* Cards */
+        .card {
+            border: none;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .skill-badge {
+            background-color: #e9ecef;
+            color: #495057;
+            padding: 5px 12px;
+            border-radius: 20px;
+            margin: 3px;
+            display: inline-block;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* Timeline for Education */
+        .timeline-item {
+            border-left: 3px solid var(--primary-color);
+            padding-left: 20px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            width: 12px;
+            height: 12px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            position: absolute;
+            left: -7.5px;
+            top: 5px;
+        }
+
+        .date-badge {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-bottom: 5px;
+            display: inline-block;
+        }
+        
+        .contact-info i {
+            width: 25px;
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Saranstalin S.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section" id="about">
+        <div class="container">
+            <h1>Saranstalin Sarveswaran</h1>
+            <p class="lead">CSE Student | Python & C++ Developer | Web Enthusiast</p>
+            <div class="contact-info mt-3 mb-4">
+                <p><i class="fas fa-map-marker-alt"></i> Salem, Tamil Nadu</p>
+                <p><i class="fas fa-phone"></i> +91 93603 20773</p>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:stalinsaran2020@gmail.com" class="text-white text-decoration-none">stalinsaran2020@gmail.com</a></p>
+            </div>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/stalinsaran-sarveswaran-928a7138" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/Saran2007-prog" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="mt-4">
+                <button onclick="window.print()" class="btn btn-outline-light btn-sm"><i class="fas fa-download"></i> Save as PDF</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="row">
+                <div class="col-md-10">
+                    <div class="timeline-item">
+                        <h4>Bachelor of Technology in Computer Science & Engineering</h4>
+                        <h5 class="text-primary">Government College of Engineering, Salem</h5>
+                        <span class="date-badge">2024 - Present (Expected 2028)</span>
+                        <p class="mt-2"><strong>Current Semester:</strong> 4th Semester</p>
+                        <p><strong>CGPA:</strong> 9.21 / 10.0</p>
+                        <p class="text-muted small">
+                            <strong>Relevant Coursework:</strong> Data Structures & Algorithms, Object Oriented Programming (C++), Discrete Mathematics, Digital Principles & System Design, Operating Systems, Computer Organization & Architecture.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card p-3 text-center">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary"><i class="fas fa-code mb-2"></i> Languages</h5>
+                            <div>
+                                <span class="skill-badge">C</span>
+                                <span class="skill-badge">C++</span>
+                                <span class="skill-badge">Python</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card p-3 text-center">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary"><i class="fas fa-laptop-code mb-2"></i> Web Dev</h5>
+                            <div>
+                                <span class="skill-badge">HTML</span>
+                                <span class="skill-badge">CSS</span>
+                                <span class="skill-badge">JavaScript (Basics)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card p-3 text-center">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary"><i class="fas fa-tools mb-2"></i> Tools</h5>
+                            <div>
+                                <span class="skill-badge">VS Code</span>
+                                <span class="skill-badge">GitHub</span>
+                                <span class="skill-badge">Linux (Ubuntu)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card p-3 text-center">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary"><i class="fas fa-brain mb-2"></i> Core Concepts</h5>
+                            <div>
+                                <span class="skill-badge">OOPs</span>
+                                <span class="skill-badge">DSA</span>
+                                <span class="skill-badge">OS</span>
+                                <span class="skill-badge">COA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h4 class="card-title">LAT - Task Management App</h4>
+                            <h6 class="text-muted mb-3">Technologies: HTML, CSS, JavaScript</h6>
+                            <p class="card-text">
+                                A list application website designed to help users manage tasks efficiently. It allows users to allocate specific times to tasks to ensure timely completion.
+                            </p>
+                            <ul>
+                                <li>Implemented responsive layout for both mobile and desktop screens.</li>
+                                <li>Deployed using GitHub Pages.</li>
+                            </ul>
+                            <a href="https://saran2007-prog.github.io/List-application" target="_blank" class="btn btn-primary btn-sm mt-2">
+                                <i class="fas fa-external-link-alt"></i> View Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="list-group">
+                <a href="#" class="list-group-item list-group-item-action">
+                    <div class="d-flex w-100 justify-content-between">
+                        <h5 class="mb-1"><i class="fas fa-certificate text-warning me-2"></i> C++ Beginner</h5>
+                        <small class="text-muted">Infosys Springboard</small>
+                    </div>
+                    <p class="mb-1">Completed comprehensive training on C++ fundamentals.</p>
+                </a>
+                <a href="#" class="list-group-item list-group-item-action">
+                    <div class="d-flex w-100 justify-content-between">
+                        <h5 class="mb-1"><i class="fas fa-certificate text-warning me-2"></i> Python Programming</h5>
+                        <small class="text-muted">Reliance Foundation (NSDC)</small>
+                    </div>
+                    <p class="mb-1">Certified in core Python programming concepts.</p>
+                </a>
+                <a href="#" class="list-group-item list-group-item-action">
+                    <div class="d-flex w-100 justify-content-between">
+                        <h5 class="mb-1"><i class="fas fa-certificate text-warning me-2"></i> Frontend Web Development</h5>
+                        <small class="text-muted">Infosys Springboard</small>
+                    </div>
+                    <p class="mb-1">Coursework covering HTML, CSS, and web design principles.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Saranstalin Sarveswaran. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
